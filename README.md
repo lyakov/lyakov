@@ -1,16 +1,19 @@
-## Hi there 👋
+# Alex Lyakhovich
 
-<!--
-**lyakov/lyakov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI tools that people keep using after I hand them over.
+Sheepshead Bay, Brooklyn. I teach in English and Russian.
 
-Here are some ideas to get you started:
+## Selected work
+- **Property Buy / No Buy**: AI due-diligence workflow used by Brooklyn real estate
+  firms to advise clients buying in Florida. Labels every finding as verified,
+  estimated or unverified, runs stress tests, and refuses to give a verdict on missing facts.
+- **STE writing skill**: rewrites any text in ASD-STE100 Simplified Technical English.
+  Adopted voluntarily by 8 project managers.
+- **outlook-To-MD**: Outlook-to-Markdown exporter for LLM ingestion. 188 tests, CI on
+  Windows and Linux.
+- **Teams chat to Markdown**: extended an open-source Teams web chat exporter to
+  output Markdown for AI use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+Founded two consulting firms serving NY small businesses (1999, 2013).
+Taught math and computer science for 4 years. Daily tools: ChatGPT, Claude, Gemini, Codex.
