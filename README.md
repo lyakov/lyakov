@@ -28,7 +28,7 @@ Transcript > remove names > draft notes on a local model > check quotes > restor
 | Repo | Built with | Worth a look |
 |---|---|---|
 | [pm-sanitizer](https://github.com/lyakov/pm-sanitizer) | Python 3.11+, standard library only | [Design rules](https://github.com/lyakov/pm-sanitizer/blob/main/DESIGN.md) and the leak check that blocks output |
-| [outlook-To-MD](https://github.com/lyakov/outlook-To-MD) | Python 3.9+, Outlook desktop on Windows | One adapter module holds all Outlook access, so tests run without Outlook |
+| [outlook-To-MD](https://github.com/lyakov/outlook-To-MD) | Python 3.11+, Outlook desktop on Windows | One adapter module holds all Outlook access, so tests run without Outlook |
 | [trashcan-ai](https://github.com/lyakov/trashcan-ai) | Bash, Python, llama.cpp on Vulkan | [Decision log](https://github.com/lyakov/trashcan-ai/blob/main/docs/decisions.md) and [benchmarks](https://github.com/lyakov/trashcan-ai/blob/main/docs/benchmarks.md) |
 | [mac-mini-ai-lab](https://github.com/lyakov/mac-mini-ai-lab) | Python, llama.cpp on Metal | Published scores you can recalculate without running a model |
 
