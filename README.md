@@ -1,52 +1,46 @@
-# Alex Lyakhovich
+# Hi, I'm Alex
 
-Senior IT project manager in Brooklyn, NY. I build tools that turn meetings and email into project records you can check against the source.
+I'm a senior IT project manager in the ITT department at NYC Parks. On my own time, I build tools that turn meetings and email into project records you can check against the source.
 
-## PM workflow: from transcript to checked notes
+I came to IT from mechanical engineering and aerospace manufacturing, with a few years of college teaching along the way.
 
-Transcript > remove names > draft notes on a local model > check quotes > restore names
+## The problem I'm working on
 
-| Step | Repo | What it does |
-|---|---|---|
-| Collect | [outlook-To-MD](https://github.com/lyakov/outlook-To-MD) | Exports Outlook mail to Markdown, with filters and scheduled runs. Name removal for email is not built yet. |
-| Protect | [pm-sanitizer](https://github.com/lyakov/pm-sanitizer) | Replaces names in Teams transcripts with role labels, stops on possible leaks, and restores real names afterward. Runs offline. |
-| Draft and check | [trashcan-ai](https://github.com/lyakov/trashcan-ai) | Runs local models on a 2013 Mac Pro. Drafts 10-section PMO notes, then a script checks each quote and its speaker. |
-| Evaluate | [mac-mini-ai-lab](https://github.com/lyakov/mac-mini-ai-lab) | Tests how well a small local model extracts decisions, owners and deadlines. |
-| Write | [ste](https://github.com/lyakov/ste) | AI skill that rewrites text in Simplified Technical English. Adopted voluntarily by 8 project managers. |
+In my early tests, local AI models wrote useful meeting notes but credited some statements to the wrong person. For a project manager, a wrong name on a decision or deadline is a real problem.
 
-### What testing shows
+So I built a workflow that removes names, drafts the notes on my own hardware, checks each quote against the transcript, and then restores the names.
 
-- **Notes pipeline:** 244 of 247 extracted items matched their source line across [five runs of one sanitized meeting](https://github.com/lyakov/trashcan-ai/blob/main/docs/11-quality-next-performance-assessment.md).
-- **Small-model extraction:** 18 of 33 synthetic meetings [passed strict review](https://github.com/lyakov/mac-mini-ai-lab/blob/main/docs/releases/v0.8.0.md). A person still needs to confirm owners, dates and decisions.
+| Step | Project | What it does | Built with |
+|---|---|---|---|
+| Collect | [outlook-To-MD](https://github.com/lyakov/outlook-To-MD) | Exports Outlook mail to Markdown. Name removal for email is not built yet. | Python, Outlook on Windows |
+| Protect | [pm-sanitizer](https://github.com/lyakov/pm-sanitizer) | Replaces names in Teams transcripts, stops on possible leaks, and restores the names later. | Python, standard library only |
+| Draft and check | [trashcan-ai](https://github.com/lyakov/trashcan-ai) | Drafts PMO notes on a 2013 Mac Pro, then a script checks each quote and its speaker. | Bash, Python, llama.cpp |
+| Evaluate | [mac-mini-ai-lab](https://github.com/lyakov/mac-mini-ai-lab) | Tests how well a small local model finds decisions, owners and deadlines. | Python, llama.cpp |
+| Write | [ste](https://github.com/lyakov/ste) | Rewrites text in Simplified Technical English. Adopted voluntarily by 8 project managers. | AI skill |
 
-### Where to start
+**[Start with pm-sanitizer](https://github.com/lyakov/pm-sanitizer#readme)**, or read [how the notes are checked](https://github.com/lyakov/trashcan-ai/blob/main/docs/10-notes-pipeline.md).
 
-**If you manage projects:** read the [pm-sanitizer guide](https://github.com/lyakov/pm-sanitizer#readme), then see [how the notes are checked](https://github.com/lyakov/trashcan-ai/blob/main/docs/10-notes-pipeline.md).
+## What I've learned so far
 
-**If you write code:**
+- **Checking helps:** 244 of 247 extracted items matched their source line in [five runs of one sanitized meeting](https://github.com/lyakov/trashcan-ai/blob/main/docs/11-quality-next-performance-assessment.md). The other three were set aside for review.
+- **Small models still need a reviewer:** only 18 of 33 synthetic meetings [passed strict review](https://github.com/lyakov/mac-mini-ai-lab/blob/main/docs/releases/v0.8.0.md).
 
-| Repo | Built with | Worth a look |
-|---|---|---|
-| [pm-sanitizer](https://github.com/lyakov/pm-sanitizer) | Python 3.11+, standard library only | [Design rules](https://github.com/lyakov/pm-sanitizer/blob/main/DESIGN.md) and the leak check that blocks output |
-| [outlook-To-MD](https://github.com/lyakov/outlook-To-MD) | Python 3.11+, Outlook desktop on Windows | One adapter module holds all Outlook access, so tests run without Outlook |
-| [trashcan-ai](https://github.com/lyakov/trashcan-ai) | Bash, Python, llama.cpp on Vulkan | [Decision log](https://github.com/lyakov/trashcan-ai/blob/main/docs/decisions.md) and [benchmarks](https://github.com/lyakov/trashcan-ai/blob/main/docs/benchmarks.md) |
-| [mac-mini-ai-lab](https://github.com/lyakov/mac-mini-ai-lab) | Python, llama.cpp on Metal | Published scores you can recalculate without running a model |
+I publish the failed tests too.
 
-All of these repos use the MIT license.
+## About me
 
-### How I build
+- More than 30 years of technical project work, first in aerospace manufacturing and now in government IT.
+- Before my current role, I was a mechanical engineer at NYC Parks. I started and led a remote monitoring program with sensors in more than 60 buildings and over 75 million data points collected.
+- Founded an engineering and IT consulting firm for small aerospace manufacturers, ran it for 14 years, and trained more than 200 engineers and CNC programmers.
+- Taught college mathematics, programming, data structures and database design for nearly four years.
+- I work in English, Russian and Ukrainian.
 
-- Names come out of a transcript before it reaches a model machine. Private inputs stay out of these repos.
-- Scripts check the evidence. People approve the notes.
-- Failed tests are published with the passes.
+## Beyond project management
 
-## Other work
+I also build property research tools: [Property Buy / No Buy](https://github.com/lyakov/property-buy-no-buy), used by Brooklyn real estate firms advising Florida buyers, and [NYC Property Due Diligence](https://github.com/lyakov/nyc-property-due-diligence), which works from free public records.
 
-- [Property Buy / No Buy](https://github.com/lyakov/property-buy-no-buy): due-diligence skill used by Brooklyn real estate firms advising Florida buyers.
-- [NYC Property Due Diligence](https://github.com/lyakov/nyc-property-due-diligence): researches NYC properties from free public records.
+## Get in touch
 
-## Background
+If you manage projects and want AI notes you can check, or you want to improve one of these tools, open an issue in its repo or find me on [LinkedIn](https://www.linkedin.com/in/alexanderlyakhovich/).
 
-Founded two consulting firms serving NY small businesses (1999, 2013). Taught math and computer science for 4 years. I teach in English and Russian.
-
-*Personal projects, built on my own time. Not affiliated with or endorsed by my employer.*
+*Views here are my own. The projects above are personal, built on my own time, and not affiliated with or endorsed by NYC Parks or the City of New York.*
